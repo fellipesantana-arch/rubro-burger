@@ -1,4 +1,4 @@
-# Rubro Burger — Projeto Final de Desenvolvimento de Interfaces
+# Rubro Burger
 
 Projeto académico desenvolvido para a disciplina Desenvolvimento de Interfaces, com orientação do Prof. Dr. Felipe Batista da Silva, no CEUB. A proposta consiste numa aplicação web de fast food fictícia com foco em usabilidade, acessibilidade segundo a WCAG 2.2, análise de contraste, temas claro/escuro e organização do código em `index.html`.
 
